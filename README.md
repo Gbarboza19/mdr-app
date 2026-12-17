@@ -142,7 +142,7 @@ docs/                     → prints e gif usados neste README
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/SEU-USUARIO/mdr-app.git
+git clone https://github.com/Gbarboza19/mdr-app.git
 cd mdr-app
 
 # 2. Instalar as dependências
