@@ -169,6 +169,9 @@ npx expo start
 
 Todo o grupo participou da montagem do projeto, e os labs realizados durante as aulas ajudaram muito a todos a montar o projeto da maneira mais íntegra possível. Já tínhamos trabalhado com a MDR no projeto de Engenharia de Software e Ecologia, que consistiu em criar um site para computador para a empresa. Porém, nada se comparou a criar um aplicativo para celular: foi algo muito dinâmico, que nos fez pensar e aprender muito.
 
+### Participação
+- **Gabriel Martins Barboza:** criação do código e das interações do app.
+
 ### Próximos passos
 - Sincronizar os dados com a nuvem (Firebase/Firestore) para a equipe da MDR atender pelo próprio painel.
 - Login com perfis separados de **cliente** e **equipe**, substituindo a "Área da equipe MDR" simulada.
